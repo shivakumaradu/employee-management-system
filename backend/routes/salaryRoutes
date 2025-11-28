@@ -1,0 +1,10 @@
+// backend/routes/salaryRoutes.js
+const express = require('express');
+const router = express.Router();
+const salaryController = require('../controllers/salaryController');
+
+// You can add authentication middleware here if needed
+router.post('/calculate-salary', salaryController.calculateSalary);
+router.get('/salary-slip/:employee_id/:month/:year', salaryController.getSalarySlip);
+
+module.exports = router;
