@@ -140,4 +140,4 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
 
-**/node_modules/
+backend/node_modules/
